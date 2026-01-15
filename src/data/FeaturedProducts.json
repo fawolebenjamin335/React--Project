@@ -1,0 +1,37 @@
+[
+    {
+        "id":1,
+        "image":"/src/assets/image4.jpg ",
+        "name":"Sourdough Bread",
+        "price":7000
+
+    },
+    {
+        "id":2,
+        "image":"/src/assets/image8.jpg ",
+        "name":"Baguette",
+        "price":7200
+
+    },
+    {
+        "id":3,
+        "image":"/src/assets/image10.jpg ",
+        "name":"Whole Wheat Bread",
+        "price":7500
+
+    },
+    {
+        "id":4,
+        "image":"/src/assets/image9.jpg ",
+        "name":"Rye Bread",
+        "price":10000
+
+    },
+    {
+        "id":5,
+        "image":"/src/assets/image10.jpg ",
+        "name":"Multigrain Bread",
+        "price":8500
+
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "title": "Freshly Baked Bread",
+        "description": "Experience the aroma and taste of our freshly baked bread every morning.",
+        "image": "/src/assets/image1.jpg"
+    },
+    {
+        "id": 2,
+        "title": "Artisan Bread",
+        "description": "Handcrafted with care and traditional techniques.",
+        "image": "/src/assets/image2.jpg"
+    },
+    {
+        "id": 3,
+        "title": "Healthy Ingredients",
+        "description": "Made with organic and wholesome ingredients for a better you.",
+        "image": "/src/assets/image3.jpg"
+    },
+    {
+        "id": 4,
+        "title": "Custom Orders",
+        "description": "Get your favorite bread made just the way you like it.",
+        "image": "/src/assets/image5.jpg"
+    },
+    {
+        "id": 5,
+        "title": "Grounded Recipe",
+        "description": "Are you thinking about what to eat your bread with? We got your back!",
+        "image": "/src/assets/image6.jpg"
+    }
+]

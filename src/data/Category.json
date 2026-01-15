@@ -1,0 +1,25 @@
+[
+    {
+        "id": 1,
+        "image": "/src/assets/imgae14.jpg",
+        "title": "Quality Ingredients"
+
+    },
+    {
+        "id": 2,
+        "image": "/src/assets/image15.jpg",
+        "title": "Skilled Bakers"
+
+    },
+    {
+        "id": 3,
+        "image": "/src/assets/image16.jpg",
+        "title": "Variety of Breads"
+    },
+    {
+        "id": 4,
+        "section": "category",
+        "image": "/src/assets/image17.jpg",
+        "title": "Customer Satisfaction"
+    }
+]
