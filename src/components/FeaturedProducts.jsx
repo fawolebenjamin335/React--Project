@@ -47,7 +47,7 @@ const FeaturedProducts = () => {
                 ₦{product.price.toLocaleString()}
               </p>
 
-              <button className="mt-4 w-full bg-[#8B5E3C] text-white py-2 rounded-lg hover:bg-[#734b2f] transition">
+              <button className="mt-4 w-full bg-[#8B5E3C] text-white py-2 rounded-lg hover:bg-[#734b2f] active:bg-[#b47446] transition">
                 Add to Cart
               </button>
             </div>

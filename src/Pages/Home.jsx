@@ -4,6 +4,7 @@ import FeaturedProducts from '../components/FeaturedProducts'
 import Hero from './Hero'
 import WhyChooseUs from '../components/WhyUs'
 import Category from '../components/Category'
+import  Testimoiea from '../components/Testimoiea'
 
 const Home = () => {
   return (
@@ -14,6 +15,8 @@ const Home = () => {
       <FeaturedProducts/>
       <WhyChooseUs />
       <Category/>
+      <Testimoiea />
+    
       
         
       

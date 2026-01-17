@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Alice Johnson",
+        "testimonial": "The bread here is absolutely delicious! I can't get enough of their sourdough.",
+        "image": "/src/assets/woman.jpg",
+        "ratings": 3
+    },
+    {
+        "id": 2,
+        "name": "Alex Fergussen",
+        "testimonial": "Freshly baked and full of flavor. This bakery has become my go-to spot for bread.",
+        "image": "/src/assets/man1.jpg",
+         "ratings": 4
+    },
+    {
+        "id": 3,
+        "name": "Smith Rutherford",
+        "testimonial": "I love the variety of bread they offer. There's something for everyone!",
+        "image": "/src/assets/man2.jpg",
+         "ratings": 3
+    },
+    {
+        "id": 4,
+        "name": " Mikel Arteta",
+        "testimonial": "The aroma of freshly baked bread is heavenly. Highly recommend their whole grain loaves!",
+        "image": "/src/assets/man3.jpg",
+         "ratings": 3
+    }
+]

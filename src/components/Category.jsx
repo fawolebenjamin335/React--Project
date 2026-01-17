@@ -3,7 +3,6 @@ import React, { useEffect, useState } from "react";
 const Categories = () => {
   const [categories, setCategories] = useState([]);
 
-  // fetch JSON
   useEffect(() => {
     fetch("/src/data/Category.json")
       .then((res) => res.json())

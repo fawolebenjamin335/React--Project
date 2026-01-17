@@ -15,7 +15,7 @@ import Layout from './components/Layout';
     <div>
       
      
-      <Routes  >
+      <Routes >
         <Route element={ <Layout />} >
           <Route path='/'  element={< Home />} />
            <Route path='/about' element={< About />} />

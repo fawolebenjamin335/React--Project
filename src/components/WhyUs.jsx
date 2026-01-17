@@ -1,5 +1,6 @@
 import React from "react";
-import { Wheat, Leaf, Truck, Heart } from "lucide-react";
+import { Wheat, Leaf, Truck, AppleIcon, Heart } from "lucide-react";
+import { IoMdGitPullRequest } from "react-icons/io";
 
 const WhyChooseUs = () => {
   const features = [
@@ -7,7 +8,7 @@ const WhyChooseUs = () => {
       id: 1,
       title: "Freshly Baked Daily",
       desc: "Our bread is baked fresh every morning for maximum taste.",
-      icon: <Wheat size={32} />,
+      icon:  <Wheat size={32} />,
     },
     {
       id: 2,
@@ -23,9 +24,9 @@ const WhyChooseUs = () => {
     },
     {
       id: 4,
-      title: "Made With Love",
-      desc: "Family recipes crafted with passion and care.",
-      icon: <Heart size={32} />,
+      title: "Made with Love",
+      desc: " Baked with care and passion in every loaf.",
+      icon: <Heart size={32} />
     },
   ];
 

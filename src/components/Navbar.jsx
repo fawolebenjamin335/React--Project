@@ -3,7 +3,7 @@ import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { ShoppingCart, User } from "lucide-react";
 
-import name from "../assets/name.png"; 
+
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -27,7 +27,7 @@ const Navbar = () => {
 
           {/* LOGO */}
           <NavLink to="/" className="flex items-center gap-2">
-            <img src={name} alt="Brand name" className="h-[8em] md:h-[10em] absolute w-auto md:top-[-2em] p-0 m-0 md:left-[0em] left-[5em] top-[-0.5em] " />
+            <img src="/name.png" alt="Brand name" className="h-[8em] md:h-[10em] absolute w-auto md:top-[-2em] p-0 m-0 md:left-[0em] left-[5em] top-[-0.5em] " />
           </NavLink>
 
           {/* DESKTOP LINKS */}

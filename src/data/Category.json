@@ -2,24 +2,29 @@
     {
         "id": 1,
         "image": "/src/assets/imgae14.jpg",
-        "title": "Quality Ingredients"
+        "title": "Quality Ingredients",
+        "name": "Chocolate Bread"
 
     },
     {
         "id": 2,
         "image": "/src/assets/image15.jpg",
-        "title": "Skilled Bakers"
+        "title": "Skilled Bakers",
+         "name": "Baguette"
+
 
     },
     {
         "id": 3,
         "image": "/src/assets/image16.jpg",
-        "title": "Variety of Breads"
+        "title": "Variety of Breads",
+        "name": "Rye Bread"
     },
     {
         "id": 4,
         "section": "category",
         "image": "/src/assets/image17.jpg",
-        "title": "Customer Satisfaction"
+        "title": "Customer Satisfaction",
+        "name": "Head Rich"
     }
 ]
